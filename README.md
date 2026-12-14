@@ -86,13 +86,14 @@ Também dá para abrir `data/financeiro.db` no [DB Browser for SQLite](https://s
 
 A receita fica em torno de R$ 1,25 milhão por mês e a despesa em torno de R$ 640 mil, então o saldo é positivo em todos os meses. O único pico de despesa é em **dezembro/2025: R$ 710 mil, alta de 10,5%** sobre novembro, seguido de queda de 7,5% em janeiro (consulta 06).
 
-![Receita x despesa](01_receita_despesa_mensal)
+![Receita x despesa](analise-financeira-sql-python/images/01_receita_despesa_mensal.png)
 
 ### Onde o dinheiro é gasto
 
 Moradia (50,1%) e alimentação (25,4%) somam mais de 75% de todas as despesas. Lazer vem em terceiro, com 12,1%.
 
-![Gasto por categoria](images/02_gasto_por_categoria.png)
+![Gasto por categoria](analise-financeira-sql-python/images/02_gasto_por_categoria.png
+)
 
 ### Inadimplência
 
@@ -102,7 +103,7 @@ Moradia (50,1%) e alimentação (25,4%) somam mais de 75% de todas as despesas. 
 | Premium | 24 | 4 | 16,7% |
 | Empresarial | 8 | 0 | 0,0% |
 
-![Inadimplência por segmento](images/03_inadimplencia_por_segmento.png)
+![Inadimplência por segmento](analise-financeira-sql-python/images/03_inadimplencia_por_segmento.png)
 
 ### Outros destaques
 
