@@ -1,0 +1,4 @@
+segmento,qtd_emprestimos,qtd_atrasados,taxa_inadimplencia_pct,valor_contratado,valor_em_atraso
+Básico,38,7,18.4,550082.12,103875.4
+Premium,24,4,16.7,896582.38,147480.94
+Empresarial,8,0,0.0,563849.91,0.0
